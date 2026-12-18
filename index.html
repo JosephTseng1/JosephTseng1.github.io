@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101820">
+<meta name="description" content="Joseph Tseng — backend software engineer with Amazon experience in cloud infrastructure, IAM, serverless systems, and agentic AI.">
+<title>Joseph Tseng — Backend Software Engineer</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="header">
+  <nav class="nav shell" aria-label="Main navigation">
+    <a class="wordmark" href="#top" aria-label="Joseph Tseng home"><span class="mark">JT<span>.</span></span><span>Joseph Tseng</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation"><span></span><span></span></button>
+    <div id="nav-links" class="nav-links">
+      <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact" class="nav-contact">Contact</a>
+    </div>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero shell" aria-labelledby="hero-title">
+    <div class="hero-main">
+      <p class="eyebrow"><span class="small-dot"></span> BACKEND SOFTWARE ENGINEER</p>
+      <h1 id="hero-title">I'm Joseph<br>Tseng<span class="accent">.</span></h1>
+      <p class="hero-lede">Building reliable backend systems, cloud infrastructure, and intelligent developer tools.</p>
+      <p class="hero-copy">Former Amazon SDE with nearly three years of experience in identity and access management. Currently pursuing an M.S. in Computer Science at the University of Washington Bothell.</p>
+      <div class="actions">
+        <a class="button primary" href="Joseph_Tseng_Resume.pdf" download>Download résumé</a>
+        <a class="button secondary" href="#projects">View my work</a>
+      </div>
+      <div class="socials"><a href="https://github.com/JosephTseng1" target="_blank" rel="noopener noreferrer">GitHub</a><span>·</span><a href="https://www.linkedin.com/in/joseph-tseng-268a7a121/" target="_blank" rel="noopener noreferrer">LinkedIn</a><span>·</span><a href="mailto:joeytseng11@gmail.com">Email</a></div>
+    </div>
+    <aside class="hero-visual" aria-label="Areas of engineering experience">
+      <div class="visual-top"><span>ENGINEERING FOCUS</span><span class="visual-dots"><i></i><i></i><i></i></span></div>
+      <div class="visual-inner">
+        <p class="visual-title">Systems that work<br>at real scale<span class="accent">.</span></p>
+        <div class="stack-flow">
+          <div class="flow-node"><span class="node-icon">API</span><div><strong>Backend services</strong><small>Python · Java · REST APIs</small></div></div>
+          <div class="flow-line"></div>
+          <div class="flow-node"><span class="node-icon">AWS</span><div><strong>Cloud infrastructure</strong><small>Lambda · DynamoDB · CDK</small></div></div>
+          <div class="flow-line"></div>
+          <div class="flow-node"><span class="node-icon">AI</span><div><strong>Agentic applications</strong><small>FastAPI · Claude · Tool calling</small></div></div>
+        </div>
+        <div class="visual-bottom"><span class="tiny-mark"></span> Seattle area, Washington</div>
+      </div>
+    </aside>
+  </section>
+  <section class="impact shell" aria-label="Engineering impact at Amazon">
+    <div><strong>10K<span>+</span></strong><p>Internal users served</p></div>
+    <div><strong>104K<span>+</span></strong><p>IAM roles supported</p></div>
+    <div><strong>1d <span class="to">to</span> 10m</strong><p>Account provisioning time</p></div>
+  </section>
+  <section class="section shell" id="experience">
+    <div class="section-head"><div><p class="eyebrow">EXPERIENCE</p><h2>Engineering in production.</h2></div><p>Building secure, scalable services for real business needs.</p></div>
+    <article class="experience">
+      <div class="role-heading"><div class="company-mark" aria-hidden="true">a<span>.</span></div><div><h3>Software Development Engineer</h3><p>Amazon · Information Security, IAM</p></div><time>Nov 2021 – Aug 2024</time></div>
+      <div class="experience-grid">
+        <div class="work-item"><div><h4>Account discovery API</h4><p>Built a Python serverless API using Elasticsearch and DynamoDB to help 10,000+ internal users retrieve their authorized AWS accounts.</p><div class="tags"><span>Python</span><span>AWS Lambda</span><span>DynamoDB</span></div></div></div>
+        <div class="work-item"><div><h4>Multi-party authorization</h4><p>Developed Java APIs for 104,000+ IAM roles, supporting an automated enforcement system that reduced coverage gaps from over 50% to near zero.</p><div class="tags"><span>Java</span><span>IAM</span><span>Security</span></div></div></div>
+        <div class="work-item"><div><h4>Account provisioning</h4><p>Developed backend components and infrastructure that helped reduce AWS account provisioning time from one day to ten minutes.</p><div class="tags"><span>TypeScript</span><span>AWS CDK</span><span>Python</span></div></div></div>
+        <div class="work-item"><div><h4>Event-driven services &amp; auditing</h4><p>Built asynchronous email notifications with Lambda, SQS and SES, plus an API supporting review of over 100,000 emergency-access events.</p><div class="tags"><span>SQS</span><span>SES</span><span>REST APIs</span></div></div></div>
+      </div>
+    </article>
+  </section>
+  <section class="section project-section" id="projects">
+    <div class="shell">
+      <div class="section-head"><div><p class="eyebrow">SELECTED PROJECT</p><h2>Building with agentic AI.</h2></div><p>Applying backend engineering to intelligent incident investigation.</p></div>
+      <article class="project">
+        <div class="project-content"><div class="project-date">OCTOBER 2026 · PERSONAL PROJECT</div><h3>AI Incident<br>Investigation Agent</h3><p>A backend that uses Claude tool calling to gather evidence across logs, metrics, service health, and deployment history, then produce a root-cause investigation.</p><ul class="check-list"><li>FastAPI backend with Python investigation tools</li><li>Bounded, multi-round tool-execution loop</li><li>Evidence-based analysis using simulated infrastructure data</li></ul><div class="tags"><span>Python</span><span>FastAPI</span><span>Claude API</span><span>Agentic AI</span></div><a class="button secondary" href="https://github.com/JosephTseng1/claude-incident-agent" target="_blank" rel="noopener noreferrer">View project on GitHub</a></div>
+        <div class="project-diagram" aria-label="Illustrative project architecture">
+          <div class="diagram-top"><span>INVESTIGATION FLOW</span><span>ARCHITECTURE</span></div>
+          <div class="diagram-body">
+            <div class="diagram-node request"><span>API</span><div><strong>Incident request</strong><small>FastAPI endpoint</small></div></div>
+            <div class="connector"></div>
+            <div class="diagram-node agent"><span>AI</span><div><strong>Claude investigation agent</strong><small>Bounded tool-selection loop</small></div></div>
+            <div class="branch-line"></div>
+            <div class="tool-grid"><div>Log search</div><div>Service health</div><div>Metrics</div><div>Deployments</div></div>
+            <div class="connector"></div>
+            <div class="diagram-node report"><span>✓</span><div><strong>Investigation report</strong><small>Evidence-based root cause</small></div></div>
+          </div>
+          <p class="diagram-caption">Conceptual flow · Uses simulated infrastructure evidence</p>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="section shell" id="skills">
+    <div class="section-head"><div><p class="eyebrow">TECHNICAL SKILLS</p><h2>My engineering toolkit.</h2></div></div>
+    <div class="skill-grid">
+      <article><h3>Languages</h3><p>Java · Python · TypeScript · SQL</p></article>
+      <article><h3>Backend &amp; architecture</h3><p>REST APIs · FastAPI · Serverless · Event-driven systems · Infrastructure as Code</p></article>
+      <article><h3>AWS &amp; infrastructure</h3><p>Lambda · DynamoDB · SQS · SES · Elasticsearch · IAM · CDK · CloudWatch</p></article>
+      <article><h3>AI &amp; development</h3><p>Claude API · Agentic AI · LLM tool calling · Git · CI/CD</p></article>
+    </div>
+  </section>
+  <section class="section shell education-section" id="education">
+    <div class="section-head"><div><p class="eyebrow">EDUCATION &amp; LEARNING</p><h2>Always learning.</h2></div><p>Continuing to deepen my knowledge of computer science and applied AI.</p></div>
+    <div class="education-grid"><div class="education-col">
+      <article class="edu-item"><div class="edu-icon uw">UW</div><div><h3>University of Washington Bothell</h3><p>M.S. in Computer Science</p><small>Sep 2026 – Present</small></div></article>
+      <article class="edu-item"><div class="edu-icon su">SU</div><div><h3>Seattle University</h3><p>B.S. in Computer Science</p><small>Sep 2016 – Jun 2020</small></div></article>
+    </div><div class="education-col">
+      <article class="edu-item"><div class="edu-icon cert">AI</div><div><h3>Agentic AI</h3><p>DeepLearning.AI</p><small>Sep 2026</small></div></article>
+      <article class="edu-item"><div class="edu-icon cert">CC</div><div><h3>Claude Code: A Highly Agentic Coding Assistant</h3><p>Anthropic</p><small>Oct 2026</small></div></article>
+    </div></div>
+  </section>
+  <section class="section shell contact-section" id="contact">
+    <div class="contact-panel"><div><p class="eyebrow">LET'S CONNECT</p><h2>Let's build<br>something meaningful<span class="accent">.</span></h2><p>I'm interested in backend software engineering, cloud infrastructure, and applied AI opportunities.</p></div><div class="contact-links"><a class="button primary" href="mailto:joeytseng11@gmail.com">Email me</a><a class="button secondary" href="https://www.linkedin.com/in/joseph-tseng-268a7a121/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a><a class="email-text" href="mailto:joeytseng11@gmail.com">joeytseng11@gmail.com</a></div></div>
+  </section>
+</main>
+<footer class="shell footer"><a class="wordmark" href="#top"><span class="mark">JT<span>.</span></span><span>Joseph Tseng</span></a><p>Backend software engineer · Seattle area</p><a href="#top">Back to top</a></footer>
+<script src="main.js" defer></script>
+</body>
+</html>
