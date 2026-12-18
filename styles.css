@@ -9,3 +9,8 @@
 .upcoming-content{max-width:760px}.project-status{display:inline-flex;align-items:center;gap:8px;color:#eac38c;font-size:14px;font-weight:650;line-height:1.4;margin-bottom:11px}.project-status>span{width:7px;height:7px;border-radius:50%;background:#eac38c;flex:none}
 .upcoming-projects h3{font-size:clamp(23px,3vw,29px);font-weight:650;letter-spacing:-.035em;margin-bottom:9px}.upcoming-content>p:not(.project-status){font-size:16px;line-height:1.65}.upcoming-projects>.button{white-space:nowrap;flex:none}
 @media(max-width:700px){.upcoming-projects{padding:22px 20px;align-items:flex-start;flex-direction:column;gap:20px}.upcoming-projects>.button{align-self:stretch;white-space:normal}}
+
+/* Affiliation logos: consistent white tiles keep each original mark readable. */
+.brand-logo{width:58px;height:58px;flex:none;display:grid;place-items:center;padding:9px;background:#f6f6f6;border:1px solid #dce1e2;border-radius:9px;overflow:hidden}
+.brand-logo img{display:block;width:100%;height:100%;max-width:38px;max-height:38px;object-fit:contain}
+@media(max-width:700px){.role-heading{grid-template-columns:58px minmax(0,1fr)}}
