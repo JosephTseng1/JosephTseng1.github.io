@@ -32,3 +32,19 @@ html[lang="zh-CN"] .role-heading time{font-family:inherit}
 @media(max-width:950px){.nav{gap:12px}.nav-links{gap:12px}.language-option{padding:6px}.language-full{display:none}.language-short{display:inline}}
 @media(max-width:700px){.nav{gap:8px}.nav>.wordmark{margin-right:auto;order:0}.nav>.language-switch{order:1}.nav>.menu-toggle{order:2;flex:none}.nav>.nav-links{order:3;margin-left:0}.language-option{padding:6px;gap:4px}.language-switch{gap:1px}.language-option img{height:12px}html[lang="zh-CN"] h1{font-size:clamp(46px,12vw,72px)}html[lang="zh-CN"] .impact strong{font-size:clamp(19px,5vw,29px)}html[lang="zh-CN"] .impact strong .to{font-size:.65em}}
 @media(max-width:370px){.nav>.wordmark{gap:7px;font-size:12px}.nav>.wordmark .mark{height:33px;min-width:33px}.language-option{padding:4px;gap:3px}.language-switch{padding:2px}.nav>.menu-toggle{width:35px;height:35px}}
+
+/* Personal portrait, retaining the technical focus alongside the skills. */
+.hero-portrait{margin:0;width:100%;aspect-ratio:1;align-self:center;overflow:hidden;border:1px solid #3c5358;border-radius:18px;background:#17282e;box-shadow:0 30px 90px #0003}
+.hero-portrait img{display:block;width:100%;height:100%;object-fit:cover}
+.focus-panel{margin-bottom:18px}
+.focus-panel .visual-inner{display:grid;grid-template-columns:minmax(185px,.65fr) minmax(0,1.7fr);gap:24px;align-items:center;padding:24px}
+.focus-panel .visual-title{font-size:27px;line-height:1.2;margin:0}
+.focus-panel .stack-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:stretch}
+.focus-panel .flow-node{flex-direction:column;align-items:flex-start;gap:10px;padding:14px;min-width:0}
+.focus-panel .node-icon{width:39px;height:39px}
+.focus-panel .flow-node strong{font-size:15px;line-height:1.35}
+.focus-panel .flow-node small{font-size:12px;overflow-wrap:anywhere}
+.focus-panel .flow-line{display:none}
+.focus-panel .visual-bottom{grid-column:1/-1;margin:0;padding-top:15px}
+@media(max-width:950px){.focus-panel .visual-inner{grid-template-columns:minmax(0,1fr);gap:16px}.focus-panel .visual-bottom{grid-column:auto}}
+@media(max-width:700px){.hero-portrait{max-width:520px}.focus-panel .visual-inner{padding:18px}.focus-panel .stack-flow{grid-template-columns:1fr}.focus-panel .flow-node{flex-direction:row;align-items:center}.focus-panel .visual-title{font-size:25px}}

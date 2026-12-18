@@ -133,6 +133,7 @@
   const ariaEntries = [...document.querySelectorAll('[aria-label]')].map(el => ({
     el, original:el.getAttribute('aria-label')
   })).filter(({original}) => Object.prototype.hasOwnProperty.call(ariaZh, original));
+  const altEntries = [...document.querySelectorAll('[data-zh-alt]')].map(el => ({el, original:el.getAttribute('alt'), translated:el.getAttribute('data-zh-alt')}));
   const preferenceKey = 'joseph-portfolio-language';
   function setLanguage(language, persist = true) {
     const chinese = language === 'zh-CN';
@@ -143,6 +144,7 @@
       : englishDescription;
     for (const {node, original, translated} of textEntries) node.nodeValue = chinese ? translated : original;
     for (const {el, original} of ariaEntries) el.setAttribute('aria-label', chinese ? ariaZh[original] : original);
+    for (const {el, original, translated} of altEntries) el.setAttribute('alt', chinese ? translated : original);
     for (const button of controls) button.setAttribute('aria-pressed', String(button.dataset.language === language));
     if (persist) {
       try { localStorage.setItem(preferenceKey, language); } catch (_) { /* Storage may be disabled. */ }
