@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#101820">
 <meta name="description" content="Joseph Tseng — backend software engineer with Amazon experience in cloud infrastructure, IAM, serverless systems, and agentic AI.">
 <title>Joseph Tseng — Backend Software Engineer</title>
-<link rel="stylesheet" href="styles.css?v=4a1460c1">
+<link rel="stylesheet" href="styles.css?v=92df5531">
 <link rel="icon" href="favicon.svg?v=ed991d51" type="image/svg+xml">
 </head>
 <body>
@@ -60,6 +60,7 @@
   <section class="section project-section" id="projects">
     <div class="shell">
       <div class="section-head"><div><p class="eyebrow">SELECTED PROJECTS</p><h2>Building intelligent systems.</h2></div><p>Applying backend engineering and machine learning to practical problems.</p></div>
+      <div class="project-cards">
       <article class="project">
         <div class="project-content"><div class="project-date">OCTOBER 2026 · PERSONAL PROJECT</div><h3>AI Incident<br>Investigation Agent</h3><p>A backend that uses Claude tool calling to gather evidence across logs, metrics, service health, and deployment history, then produce a root-cause investigation.</p><ul class="check-list"><li>FastAPI backend with Python investigation tools</li><li>Bounded, multi-round tool-execution loop</li><li>Evidence-based analysis using simulated infrastructure data</li></ul><div class="tags"><span>Python</span><span>FastAPI</span><span>Claude API</span><span>Agentic AI</span></div><a class="button secondary" href="https://github.com/JosephTseng1/claude-incident-agent" target="_blank" rel="noopener noreferrer">View project on GitHub</a></div>
         <div class="project-diagram" aria-label="Illustrative project architecture">
@@ -80,15 +81,13 @@
         <div class="project-content">
           <div class="project-date">GRADUATE MACHINE LEARNING PROJECT · UW BOTHELL</div>
           <h3>Predicting Next-Hour PM2.5 Threshold Exceedance</h3>
-          <p class="ml-subtitle">Comparing Classification Performance and New-Event Detection</p>
-          <p>A comparative machine learning study predicting whether PM2.5 exceeds a project-defined threshold of 15 μg/m³ one hour ahead, using current-hour air quality and meteorological data from Beijing's Changping monitoring station.</p>
+          <p>A comparative study predicting next-hour PM2.5 exceedances above a project-defined threshold of 15 μg/m³ using Beijing air quality and weather data.</p>
           <ul class="check-list">
-            <li>Six configurations: logistic regression and random forest using PM2.5-only, weather-only, and combined features</li>
-            <li>35,064 hourly observations, yielding 34,071 valid consecutive-hour prediction examples</li>
-            <li>Chronological 70/15/15 split, training-only preprocessing, and model selection using validation F1</li>
-            <li>Persistence benchmark, new-event detection, and paired moving-block bootstrap uncertainty analysis</li>
+            <li>Logistic regression and random forest across six configurations</li>
+            <li>34,071 valid hourly pairs · chronological 70/15/15 split</li>
+            <li>Training-only preprocessing, persistence baseline, and paired block bootstrap</li>
           </ul>
-          <div class="tags"><span>Python</span><span>Scikit-learn</span><span>NumPy</span><span>Pandas</span><span>Machine Learning</span><span>Time Series</span></div>
+          <div class="tags"><span>Python</span><span>Scikit-learn</span><span>NumPy</span><span>Pandas</span><span>Time Series</span></div>
           <a class="button secondary" href="https://github.com/JosephTseng1/pm25-exceedance-prediction" target="_blank" rel="noopener noreferrer">View project on GitHub</a>
         </div>
         <div class="project-diagram ml-results" aria-label="Held-out machine learning test results">
@@ -102,22 +101,16 @@
               <div><strong>ROC-AUC:</strong> <span class="ml-highlight">0.9629</span> <span>vs.</span> 0.8728</div>
               <div><strong>Accuracy:</strong> 90.94% <span>vs.</span> 90.59%</div>
             </div>
-            <div class="ml-crossings">
-              <h4 class="ml-heading">New-Event Detection</h4>
-              <strong class="ml-crossing-number">14.94%</strong>
-              <p class="ml-detail">36 of 241 new upward crossings detected</p>
-              <div class="ml-track" aria-hidden="true"><span style="width:14.94%"></span></div>
-              <p class="ml-detail">Persistence baseline: 0 of 241 (0%)</p>
-            </div>
             <div class="ml-stats">
-              <div><strong>37</strong><span>False alerts · 3.66% false-alert rate among eligible non-crossing hours</span></div>
-              <div><strong>+0.0020</strong><span>Test F1 improvement</span></div>
+              <div><strong class="ml-highlight">14.94%</strong><span>New-event recall · 36/241 vs. 0/241 for baseline</span></div>
+              <div><strong>37</strong><span>False alerts · 3.66% false-alert rate</span></div>
             </div>
-            <div class="ml-finding"><h4>Key Research Finding</h4><p>High F1 performance does not necessarily indicate effective early-warning detection. All three 95% bootstrap confidence intervals included zero, leaving the F1 gain statistically inconclusive.</p></div>
+            <div class="ml-finding"><p>The small F1 gain was statistically inconclusive. High F1 did not imply strong early-warning performance.</p></div>
           </div>
-          <p class="diagram-caption">UCI Beijing Multi-Site Air Quality Dataset · Changping · 2013–2017</p>
+          <p class="diagram-caption">UCI Beijing Multi-Site Air Quality · Changping</p>
         </div>
       </article>
+      </div>
       <section class="upcoming-projects" aria-labelledby="upcoming-projects-title">
         <div class="upcoming-content">
           <p class="project-status"><span aria-hidden="true"></span>In progress</p>
@@ -167,6 +160,6 @@
 </main>
 <footer class="shell footer"><a class="wordmark" href="#top"><span class="mark">JT</span><span>Joseph Tseng</span></a><p>Backend software engineer · Seattle area</p><a href="#top">Back to top</a></footer>
 <script src="main.js?v=e489969" defer></script>
-<script src="language.js?v=57bc86bd" defer></script>
+<script src="language.js?v=a4b62a17" defer></script>
 </body>
 </html>
