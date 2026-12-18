@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#101820">
 <meta name="description" content="Joseph Tseng — backend software engineer with Amazon experience in cloud infrastructure, IAM, serverless systems, and agentic AI.">
 <title>Joseph Tseng — Backend Software Engineer</title>
-<link rel="stylesheet" href="styles.css?v=9d39c012">
+<link rel="stylesheet" href="styles.css?v=4a1460c1">
 <link rel="icon" href="favicon.svg?v=ed991d51" type="image/svg+xml">
 </head>
 <body>
@@ -81,12 +81,12 @@
           <div class="project-date">GRADUATE MACHINE LEARNING PROJECT · UW BOTHELL</div>
           <h3>Predicting Next-Hour PM2.5 Threshold Exceedance</h3>
           <p class="ml-subtitle">Comparing Classification Performance and New-Event Detection</p>
-          <p>A machine learning study predicting whether next-hour PM2.5 exceeds a project-defined threshold of 15 μg/m³, using air quality and weather data from Beijing's Changping monitoring station.</p>
+          <p>A comparative machine learning study predicting whether PM2.5 exceeds a project-defined threshold of 15 μg/m³ one hour ahead, using current-hour air quality and meteorological data from Beijing's Changping monitoring station.</p>
           <ul class="check-list">
-            <li>Logistic regression and random forest across six model configurations, compared against a persistence baseline</li>
-            <li>35,064 original hourly observations and 34,071 valid consecutive-hour examples</li>
-            <li>Chronological 70/15/15 data split and training-only preprocessing</li>
-            <li>New-event detection and paired moving-block bootstrap confidence intervals</li>
+            <li>Six configurations: logistic regression and random forest using PM2.5-only, weather-only, and combined features</li>
+            <li>35,064 hourly observations, yielding 34,071 valid consecutive-hour prediction examples</li>
+            <li>Chronological 70/15/15 split, training-only preprocessing, and model selection using validation F1</li>
+            <li>Persistence benchmark, new-event detection, and paired moving-block bootstrap uncertainty analysis</li>
           </ul>
           <div class="tags"><span>Python</span><span>Scikit-learn</span><span>NumPy</span><span>Pandas</span><span>Machine Learning</span><span>Time Series</span></div>
           <a class="button secondary" href="https://github.com/JosephTseng1/pm25-exceedance-prediction" target="_blank" rel="noopener noreferrer">View project on GitHub</a>
@@ -94,29 +94,28 @@
         <div class="project-diagram ml-results" aria-label="Held-out machine learning test results">
           <div class="diagram-top"><span>HELD-OUT TEST RESULTS</span><span>5,111 SAMPLES</span></div>
           <div class="ml-results-body">
-            <h4 class="ml-heading">Classification Performance</h4>
-            <table class="ml-comparison">
-              <thead><tr><th scope="col">Metric</th><th scope="col">LR Combined</th><th scope="col">Persistence</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">F1 score</th><td>0.9397</td><td>0.9377</td></tr>
-                <tr><th scope="row">ROC-AUC</th><td>0.9629</td><td>0.8728</td></tr>
-                <tr><th scope="row">Accuracy</th><td>90.94%</td><td>90.59%</td></tr>
-              </tbody>
-            </table>
+            <h4 class="ml-heading">F1 Score</h4>
+            <div class="ml-bar-row"><div><span>Combined logistic regression</span><strong>0.9397</strong></div><div class="ml-track" aria-hidden="true"><span style="width:93.97%"></span></div></div>
+            <div class="ml-bar-row baseline"><div><span>Persistence baseline</span><strong>0.9377</strong></div><div class="ml-track" aria-hidden="true"><span style="width:93.77%"></span></div></div>
+            <div class="ml-axis" aria-hidden="true"><span>0</span><span>0.5</span><span>1.0</span></div>
+            <div class="ml-secondary">
+              <div><strong>ROC-AUC:</strong> <span class="ml-highlight">0.9629</span> <span>vs.</span> 0.8728</div>
+              <div><strong>Accuracy:</strong> 90.94% <span>vs.</span> 90.59%</div>
+            </div>
             <div class="ml-crossings">
-              <h4 class="ml-heading">New Exceedance Detection</h4>
+              <h4 class="ml-heading">New-Event Detection</h4>
               <strong class="ml-crossing-number">14.94%</strong>
               <p class="ml-detail">36 of 241 new upward crossings detected</p>
               <div class="ml-track" aria-hidden="true"><span style="width:14.94%"></span></div>
-              <p class="ml-detail">Persistence baseline: 0 detected (0%)</p>
+              <p class="ml-detail">Persistence baseline: 0 of 241 (0%)</p>
             </div>
             <div class="ml-stats">
-              <div><strong>37</strong><span>False alerts · 3.66% false-alert rate</span></div>
-              <div><strong>+0.0020</strong><span>F1 improvement</span></div>
+              <div><strong>37</strong><span>False alerts · 3.66% false-alert rate among eligible non-crossing hours</span></div>
+              <div><strong>+0.0020</strong><span>Test F1 improvement</span></div>
             </div>
-            <div class="ml-finding"><h4>Key Finding</h4><p>High classification performance does not necessarily translate into effective early-warning detection. All three 95% bootstrap confidence intervals included zero, leaving the F1 improvement statistically inconclusive.</p></div>
+            <div class="ml-finding"><h4>Key Research Finding</h4><p>High F1 performance does not necessarily indicate effective early-warning detection. All three 95% bootstrap confidence intervals included zero, leaving the F1 gain statistically inconclusive.</p></div>
           </div>
-          <p class="diagram-caption">UCI Beijing Multi-Site Air Quality Dataset · Changping Station · 2013–2017</p>
+          <p class="diagram-caption">UCI Beijing Multi-Site Air Quality Dataset · Changping · 2013–2017</p>
         </div>
       </article>
       <section class="upcoming-projects" aria-labelledby="upcoming-projects-title">
@@ -168,6 +167,6 @@
 </main>
 <footer class="shell footer"><a class="wordmark" href="#top"><span class="mark">JT</span><span>Joseph Tseng</span></a><p>Backend software engineer · Seattle area</p><a href="#top">Back to top</a></footer>
 <script src="main.js?v=e489969" defer></script>
-<script src="language.js?v=0127ba13" defer></script>
+<script src="language.js?v=57bc86bd" defer></script>
 </body>
 </html>
