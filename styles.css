@@ -58,10 +58,10 @@ h2,h3,h4,.wordmark,.visual-title,.section-head h2,.contact-panel h2,.role-headin
 .impact strong,.impact strong .to{letter-spacing:-.02em}
 /* Preserve the two-line name treatment where increased tracking needs more room. */
 @supports(font-size:1cqi){
-  .hero h1{font-size:min(clamp(68px,8vw,108px),16.5cqi)}
+  .hero h1{font-size:min(clamp(68px,8vw,108px),14cqi)}
   html[lang="zh-CN"] .hero h1{font-size:min(clamp(55px,7vw,88px),19.2cqi)}
   @media(max-width:700px){
-    .hero h1{font-size:min(clamp(65px,14vw,93px),16.5cqi)}
+    .hero h1{font-size:min(clamp(65px,14vw,93px),14cqi)}
     html[lang="zh-CN"] .hero h1{font-size:min(clamp(46px,12vw,72px),19.2cqi)}
   }
 }
