@@ -48,3 +48,20 @@ html[lang="zh-CN"] .role-heading time{font-family:inherit}
 .focus-panel .visual-bottom{grid-column:1/-1;margin:0;padding-top:15px}
 @media(max-width:950px){.focus-panel .visual-inner{grid-template-columns:minmax(0,1fr);gap:16px}.focus-panel .visual-bottom{grid-column:auto}}
 @media(max-width:700px){.hero-portrait{max-width:520px}.focus-panel .visual-inner{padding:18px}.focus-panel .stack-flow{grid-template-columns:1fr}.focus-panel .flow-node{flex-direction:row;align-items:center}.focus-panel .visual-title{font-size:25px}}
+
+/* More open, consistent typography in English and Simplified Chinese. */
+.hero-main{min-width:0;container-type:inline-size}
+.hero h1,html[lang="zh-CN"] .hero h1{letter-spacing:.015em}
+.hero-lede,html[lang="zh-CN"] .hero-lede{letter-spacing:.005em}
+h2,h3,h4,.wordmark,.visual-title,.section-head h2,.contact-panel h2,.role-heading h3,.work-item h4,.project-content h3,.skill-grid h3,.edu-item h3,.upcoming-projects h3,html[lang="zh-CN"] .section-head h2,html[lang="zh-CN"] .contact-panel h2{letter-spacing:.005em}
+.mark{letter-spacing:-.015em}
+.impact strong,.impact strong .to{letter-spacing:-.02em}
+/* Preserve the two-line name treatment where increased tracking needs more room. */
+@supports(font-size:1cqi){
+  .hero h1{font-size:min(clamp(68px,8vw,108px),16.5cqi)}
+  html[lang="zh-CN"] .hero h1{font-size:min(clamp(55px,7vw,88px),19.2cqi)}
+  @media(max-width:700px){
+    .hero h1{font-size:min(clamp(65px,14vw,93px),16.5cqi)}
+    html[lang="zh-CN"] .hero h1{font-size:min(clamp(46px,12vw,72px),19.2cqi)}
+  }
+}
