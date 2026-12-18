@@ -79,14 +79,15 @@ h2,h3,h4,.wordmark,.visual-title,.section-head h2,.contact-panel h2,.role-headin
 .ml-results .diagram-top span:last-child{color:#f5f8fa}
 .ml-results-body{padding:23px 24px 0;color:#f5f8fa}
 .ml-heading{font-size:18px;line-height:1.4;letter-spacing:.005em;font-weight:700;color:#f5f8fa;margin:0 0 12px}
-.ml-comparison{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;color:#f5f8fa;table-layout:fixed}
-.ml-comparison th,.ml-comparison td{padding:10px 4px;text-align:right;line-height:1.45;overflow-wrap:anywhere}
-.ml-comparison thead th{font-size:12px;font-weight:600;vertical-align:bottom}
-.ml-comparison th:first-child{text-align:left;padding-left:0}
-.ml-comparison td:last-child,.ml-comparison th:last-child{padding-right:0}
-.ml-comparison tbody th,.ml-comparison tbody td{border-bottom:1px solid #344952}
-.ml-comparison tbody th{font-weight:500}
-.ml-comparison tbody td:nth-child(2){font-weight:700;color:var(--accent)}
+.ml-bar-row{margin-top:18px}
+.ml-bar-row>div:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:14px;line-height:1.5;color:#f5f8fa;margin-bottom:7px}
+.ml-bar-row strong{font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700;flex-shrink:0}
+.ml-bar-row.baseline strong{color:#f5f8fa}
+.ml-bar-row.baseline .ml-track span{background:#819ca5}
+.ml-axis{display:flex;justify-content:space-between;font:11px/1.5 var(--mono);color:#f5f8fa;margin-top:7px}
+.ml-secondary{display:grid;gap:4px;font-size:14px;line-height:1.6;border-bottom:1px solid #40555d;padding:15px 0;color:#f5f8fa;font-variant-numeric:tabular-nums}
+.ml-secondary strong{font-weight:650}
+.ml-secondary .ml-highlight{color:var(--accent);font-weight:700}
 .ml-crossings{padding-top:22px}
 .ml-crossing-number{display:block;color:var(--accent);font-size:clamp(34px,4vw,46px);font-weight:750;line-height:1.15;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
 .ml-detail{color:#f5f8fa;font-size:14px;line-height:1.5;margin:6px 0 10px}
@@ -101,4 +102,4 @@ h2,h3,h4,.wordmark,.visual-title,.section-head h2,.contact-panel h2,.role-headin
 .ml-finding p{font-size:14px;line-height:1.65;color:#f5f8fa}
 .ml-results .diagram-caption{color:#f5f8fa;line-height:1.5;font-size:12px;padding:17px 24px 20px}
 @media(max-width:900px){.ml-project{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.ml-results-body{padding:18px 16px 0}.ml-results .diagram-caption{padding:16px}.ml-stats{gap:10px}.ml-comparison{font-size:13px}.ml-comparison thead th{font-size:12px}.ml-project .project-content h3{font-size:clamp(29px,7vw,38px)}}
+@media(max-width:700px){.ml-results-body{padding:18px 16px 0}.ml-results .diagram-caption{padding:16px}.ml-stats{gap:10px}.ml-bar-row>div:first-child{font-size:13px}.ml-secondary{font-size:13px}.ml-project .project-content h3{font-size:clamp(29px,7vw,38px)}}
