@@ -48,7 +48,7 @@
     "SELECTED PROJECTS": "精选项目",
     "Building intelligent systems.": "构建智能系统",
     "Applying backend engineering and machine learning to practical problems.": "将后端工程和机器学习应用于实际问题。",
-    "GRADUATE MACHINE LEARNING PROJECT · UW BOTHELL": "研究生机器学习项目 · 华盛顿大学博塞尔分校",
+    "DECEMBER 2026 · GRADUATE MACHINE LEARNING PROJECT · UW BOTHELL": "2026年12月 · 研究生机器学习项目 · 华盛顿大学博塞尔分校",
     "Predicting Next-Hour PM2.5 Threshold Exceedance": "下一小时 PM2.5 超阈值预测",
     "A comparative study predicting next-hour PM2.5 exceedances above a project-defined threshold of 15 μg/m³ using Beijing air quality and weather data.": "利用北京空气质量和气象数据开展对比研究，预测下一小时 PM2.5 是否超过项目设定的 15 μg/m³ 阈值。",
     "Logistic regression and random forest across six configurations": "逻辑回归和随机森林的六种模型配置",
