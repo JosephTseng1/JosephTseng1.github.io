@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#101820">
 <meta name="description" content="Joseph Tseng — backend software engineer with Amazon experience in cloud infrastructure, IAM, serverless systems, and agentic AI.">
 <title>Joseph Tseng — Backend Software Engineer</title>
-<link rel="stylesheet" href="styles.css?v=30533fff">
+<link rel="stylesheet" href="styles.css?v=446f8daa">
 <link rel="icon" href="favicon.svg?v=ed991d51" type="image/svg+xml">
 </head>
 <body>
@@ -59,7 +59,7 @@
   </section>
   <section class="section project-section" id="projects">
     <div class="shell">
-      <div class="section-head"><div><p class="eyebrow">SELECTED PROJECT</p><h2>Building with agentic AI.</h2></div><p>Applying backend engineering to intelligent incident investigation.</p></div>
+      <div class="section-head"><div><p class="eyebrow">SELECTED PROJECTS</p><h2>Building intelligent systems.</h2></div><p>Applying backend engineering and machine learning to practical problems.</p></div>
       <article class="project">
         <div class="project-content"><div class="project-date">OCTOBER 2026 · PERSONAL PROJECT</div><h3>AI Incident<br>Investigation Agent</h3><p>A backend that uses Claude tool calling to gather evidence across logs, metrics, service health, and deployment history, then produce a root-cause investigation.</p><ul class="check-list"><li>FastAPI backend with Python investigation tools</li><li>Bounded, multi-round tool-execution loop</li><li>Evidence-based analysis using simulated infrastructure data</li></ul><div class="tags"><span>Python</span><span>FastAPI</span><span>Claude API</span><span>Agentic AI</span></div><a class="button secondary" href="https://github.com/JosephTseng1/claude-incident-agent" target="_blank" rel="noopener noreferrer">View project on GitHub</a></div>
         <div class="project-diagram" aria-label="Illustrative project architecture">
@@ -74,6 +74,32 @@
             <div class="diagram-node report"><span>✓</span><div><strong>Investigation report</strong><small>Evidence-based root cause</small></div></div>
           </div>
           <p class="diagram-caption">Conceptual flow · Uses simulated infrastructure evidence</p>
+        </div>
+      </article>
+      <article class="project ml-project">
+        <div class="project-content">
+          <div class="project-date">GRADUATE MACHINE LEARNING PROJECT · UW BOTHELL</div>
+          <h3>Predicting Next-Hour<br>PM2.5 Exceedances</h3>
+          <p>A machine learning study predicting next-hour air pollution exceedances using hourly PM2.5 and meteorological data from Beijing's Changping monitoring station.</p>
+          <ul class="check-list">
+            <li>Logistic regression and random forest across six model configurations</li>
+            <li>Chronological evaluation and training-only preprocessing</li>
+            <li>Persistence baseline and moving-block bootstrap confidence intervals</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>Scikit-learn</span><span>NumPy</span><span>Pandas</span><span>Machine Learning</span><span>Time Series</span></div>
+          <a class="button secondary" href="https://github.com/JosephTseng1/JosephTseng1.github.io/tree/main/projects/pm25-exceedance-prediction" target="_blank" rel="noopener noreferrer">View project on GitHub</a>
+        </div>
+        <div class="project-diagram ml-results" aria-label="Held-out machine learning test results">
+          <div class="diagram-top"><span>HELD-OUT TEST RESULTS</span><span>5,111 SAMPLES</span></div>
+          <div class="ml-results-body">
+            <div class="ml-metric-heading"><strong>ROC-AUC</strong><span>Combined logistic regression vs. baseline</span></div>
+            <div class="ml-bar-row"><div><span>Logistic regression</span><strong>0.9629</strong></div><div class="ml-track"><span style="width:96.29%"></span></div></div>
+            <div class="ml-bar-row baseline"><div><span>Persistence baseline</span><strong>0.8728</strong></div><div class="ml-track"><span style="width:87.28%"></span></div></div>
+            <div class="ml-axis"><span>0</span><span>0.5</span><span>1.0</span></div>
+            <div class="ml-stats"><div><strong>0.9397</strong><span>Test F1 score</span></div><div><strong>35,064</strong><span>Hourly observations</span></div></div>
+            <p class="ml-note">F1 improvement was not statistically conclusive: all bootstrap confidence intervals included zero.</p>
+          </div>
+          <p class="diagram-caption">UCI Beijing Multi-Site Air Quality · Changping station</p>
         </div>
       </article>
       <section class="upcoming-projects" aria-labelledby="upcoming-projects-title">
@@ -125,6 +151,6 @@
 </main>
 <footer class="shell footer"><a class="wordmark" href="#top"><span class="mark">JT</span><span>Joseph Tseng</span></a><p>Backend software engineer · Seattle area</p><a href="#top">Back to top</a></footer>
 <script src="main.js?v=e489969" defer></script>
-<script src="language.js?v=e11b9f38" defer></script>
+<script src="language.js?v=301b6d29" defer></script>
 </body>
 </html>

@@ -46,6 +46,27 @@
     "Developed backend components and infrastructure that helped reduce AWS account provisioning time from one day to ten minutes.": "开发后端组件和基础设施，帮助将 AWS 账户开通时间从一天缩短至十分钟。",
     "Event-driven services & auditing": "事件驱动服务与审计",
     "Built asynchronous email notifications with Lambda, SQS and SES, plus an API supporting review of over 100,000 emergency-access events.": "使用 Lambda、SQS 和 SES 构建异步电子邮件通知，并开发支持审查超过 100,000 起紧急访问事件的 API。",
+    "SELECTED PROJECTS": "精选项目",
+    "Building intelligent systems.": "构建智能系统",
+    "Applying backend engineering and machine learning to practical problems.": "将后端工程和机器学习应用于实际问题。",
+    "GRADUATE MACHINE LEARNING PROJECT · UW BOTHELL": "研究生机器学习项目 · 华盛顿大学博塞尔分校",
+    "Predicting Next-Hour": "下一小时",
+    "PM2.5 Exceedances": "PM2.5 超标预测",
+    "A machine learning study predicting next-hour air pollution exceedances using hourly PM2.5 and meteorological data from Beijing's Changping monitoring station.": "利用北京昌平空气质量监测站的每小时 PM2.5 浓度和气象数据，开展下一小时空气污染超标预测研究。",
+    "Logistic regression and random forest across six model configurations": "比较逻辑回归和随机森林的六种模型配置",
+    "Chronological evaluation and training-only preprocessing": "按时间顺序评估模型，仅使用训练集统计量进行预处理",
+    "Persistence baseline and moving-block bootstrap confidence intervals": "持续性基线与移动区块自助法置信区间",
+    "Machine Learning": "机器学习",
+    "Time Series": "时间序列",
+    "HELD-OUT TEST RESULTS": "独立测试集结果",
+    "5,111 SAMPLES": "5,111 个样本",
+    "Combined logistic regression vs. baseline": "组合特征逻辑回归与基线对比",
+    "Logistic regression": "逻辑回归",
+    "Persistence baseline": "持续性基线",
+    "Test F1 score": "测试集 F1 分数",
+    "Hourly observations": "每小时观测数据",
+    "F1 improvement was not statistically conclusive: all bootstrap confidence intervals included zero.": "F1 分数的提升未得到统计显著性支持：所有自助法置信区间均包含零。",
+    "UCI Beijing Multi-Site Air Quality · Changping station": "UCI 北京多站点空气质量数据集 · 昌平站",
     "SELECTED PROJECT": "精选项目",
     "Building with agentic AI.": "基于 AI 智能体的开发实践",
     "Applying backend engineering to intelligent incident investigation.": "将后端工程技术应用于智能事件调查。",
@@ -111,7 +132,8 @@
     "Language preference": "语言选择",
     "Areas of engineering experience": "技术经验领域",
     "Engineering impact at Amazon": "在亚马逊的工程成果",
-    "Illustrative project architecture": "项目架构示意图"
+    "Illustrative project architecture": "项目架构示意图",
+    "Held-out machine learning test results": "机器学习独立测试集结果"
   };
   const controls = [...document.querySelectorAll('.language-option')];
   const englishTitle = document.title;
